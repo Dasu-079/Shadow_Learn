@@ -1,0 +1,9 @@
+{
+  "name": "shadowlearn",
+  "version": "1.0.0",
+  "description": "Privacy-first student collaboration platform",
+  "scripts": {
+    "start": "npx -y serve . -p 3000",
+    "dev": "npx -y serve . -p 3000"
+  }
+}
